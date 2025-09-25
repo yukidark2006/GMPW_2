@@ -1,0 +1,52 @@
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to bottom, #0b0b0d 0%, #1a0000 50%, #330000 100%);
+    background: linear-gradient(135deg, #0b0b0d 0%, #1a0000 50%, #330000 100%);
+    color: #e6e6e6;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #b30000;
+  text-align: center;
+}
+
+h2 {
+    color: #a00d0df4;
+    text-align: center;
+}
+
+h3 {
+    color: #06b706b5
+}
+
+p {
+  font-family: verdana;
+  font-size: 20px;
+}
+
+#game{
+    color: #b30000;
+}
+
+#EF {
+    font-family: 'Lucida Handwriting', cursive;
+}
+
+#info {
+    color: #be0808ac;
+}
+
+#Gheader {
+   height: 60vh;
+   background-image: url(https://i.pinimg.com/736x/6b/fc/aa/6bfcaadefabe54311e0e4f5ab13dfa2a.jpg);
+   background-size: cover;
+   background-position: center;
+   display: flex;
+   justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
